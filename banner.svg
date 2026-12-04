@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ArchLatam · Core Linux Latinoamérica">
+  <defs>
+    <radialGradient id="glow" cx="85%" cy="10%" r="70%">
+      <stop offset="0" stop-color="#9ece6a" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#9ece6a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="#0b0c13"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+
+  <!-- marca -->
+  <rect x="64" y="64" width="34" height="34" rx="8" fill="none" stroke="#9ece6a" stroke-width="4"/>
+  <text x="114" y="92" font-family="'Chakra Petch','Segoe UI',system-ui,sans-serif" font-size="34" font-weight="700" fill="#e8eaf0">archlatam</text>
+  <text x="64" y="170" font-family="'Chakra Petch','Segoe UI',system-ui,sans-serif" font-size="46" font-weight="700" fill="#e8eaf0">Core Linux</text>
+  <text x="64" y="222" font-family="'Chakra Petch','Segoe UI',system-ui,sans-serif" font-size="46" font-weight="700" fill="#9ece6a">Latinoamérica</text>
+  <text x="64" y="268" font-family="'Segoe UI',system-ui,sans-serif" font-size="20" fill="#8b90a0">Comunidad · ISO basada en Arch · ES · EN · PT-BR</text>
+
+  <!-- tarjeta terminal -->
+  <g transform="translate(660 56)">
+    <rect width="476" height="208" rx="12" fill="#12141c" stroke="#ffffff" stroke-opacity="0.14"/>
+    <path d="M0 12a12 12 0 0 1 12-12h452a12 12 0 0 1 12 12v32H0z" fill="#151822"/>
+    <circle cx="24" cy="22" r="6" fill="#f7768e"/>
+    <circle cx="46" cy="22" r="6" fill="#e0af68"/>
+    <circle cx="68" cy="22" r="6" fill="#9ece6a"/>
+    <text x="238" y="27" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="13" fill="#5c6170">archlatam@core ~</text>
+    <g font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="18">
+      <text x="24" y="92" fill="#9ece6a">$</text>
+      <text x="48" y="92" fill="#e8eaf0">neofetch</text>
+      <text x="24" y="128" fill="#7aa2f7">OS</text>
+      <text x="64" y="128" fill="#c0caf5">Core Linux (Arch)</text>
+      <text x="24" y="158" fill="#7aa2f7">DE</text>
+      <text x="64" y="158" fill="#c0caf5">KDE Plasma · GNOME</text>
+      <text x="24" y="188" fill="#9ece6a">✔</text>
+      <text x="48" y="188" fill="#e8eaf0">Listo para usar</text>
+      <rect x="226" y="172" width="10" height="20" fill="#9ece6a"/>
+    </g>
+  </g>
+</svg>
