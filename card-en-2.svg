@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="200" viewBox="0 0 580 200" role="img" aria-label="Wiki: Installation, virtual machines, bootloader and NVIDIA drivers. Open the wiki">
+<rect width="580" height="200" rx="14" fill="#151822"/>
+<rect x="0.5" y="0.5" width="579" height="199" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+<text x="32" y="46" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a" fill-opacity="0.8">02</text>
+<text x="32" y="82" font-family="'Chakra Petch','Segoe UI',system-ui,sans-serif" font-size="28" font-weight="700" fill="#e8eaf0">Wiki</text>
+<text x="32" y="114" font-family="'Segoe UI',system-ui,sans-serif" font-size="17" fill="#8b90a0">Installation, virtual machines, bootloader and</text>
+<text x="32" y="138" font-family="'Segoe UI',system-ui,sans-serif" font-size="17" fill="#8b90a0">NVIDIA drivers.</text>
+<text x="32" y="180" font-family="'Segoe UI',system-ui,sans-serif" font-size="17" font-weight="600" fill="#9ece6a">Open the wiki →</text>
+</svg>
