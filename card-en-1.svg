@@ -1,8 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="200" viewBox="0 0 580 200" role="img" aria-label="Download: The latest Core Linux «Fitz Roy» ISO. archlatam.github.io">
-<rect width="580" height="200" rx="14" fill="#151822"/>
-<rect x="0.5" y="0.5" width="579" height="199" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="224" viewBox="0 0 600 224" role="img" aria-label="Download: The latest Core Linux «Fitz Roy» ISO. archlatam.github.io">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c2030"/><stop offset="1" stop-color="#11131b"/></linearGradient>
+<radialGradient id="glow" cx="100%" cy="0%" r="75%"><stop offset="0" stop-color="#9ece6a" stop-opacity="0.16"/><stop offset="1" stop-color="#9ece6a" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000" flood-opacity="0.55"/></filter>
+</defs>
+<rect x="10" y="6" width="580" height="200" rx="14" fill="url(#g)" filter="url(#sh)"/>
+<rect x="10" y="6" width="580" height="200" rx="14" fill="url(#glow)"/>
+<rect x="10.5" y="6.5" width="579" height="199" rx="14" fill="none" stroke="#9ece6a" stroke-opacity="0.18"/>
+<g transform="translate(10 6)">
 <text x="32" y="46" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a" fill-opacity="0.8">01</text>
 <text x="32" y="82" font-family="'Chakra Petch','Segoe UI',system-ui,sans-serif" font-size="28" font-weight="700" fill="#e8eaf0">Download</text>
 <text x="32" y="114" font-family="'Segoe UI',system-ui,sans-serif" font-size="17" fill="#8b90a0">The latest Core Linux «Fitz Roy» ISO.</text>
 <text x="32" y="180" font-family="'Segoe UI',system-ui,sans-serif" font-size="17" font-weight="600" fill="#9ece6a">archlatam.github.io →</text>
+</g>
 </svg>
