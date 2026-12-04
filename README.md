@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://archlatam.github.io/#download"><img alt="Descargar" src="https://img.shields.io/badge/%E2%AC%87%20Descargar-Core%20Linux-9ece6a?style=for-the-badge&labelColor=0b0c13"></a>
+  <a href="https://archlatam.github.io/#download"><img alt="Descargar" src="https://img.shields.io/badge/Descargar-Core%20Linux-9ece6a?style=for-the-badge&labelColor=0b0c13"></a>
   <a href="https://archlatam.github.io/"><img alt="Web" src="https://img.shields.io/badge/Web-archlatam.github.io-9ece6a?style=for-the-badge&labelColor=0b0c13"></a>
   <a href="https://archlatam.github.io/wiki/"><img alt="Wiki" src="https://img.shields.io/badge/Wiki-ES%20%C2%B7%20EN%20%C2%B7%20PT--BR-9ece6a?style=for-the-badge&labelColor=0b0c13"></a>
   <a href="https://discord.gg/4r8AmxSB2B"><img alt="Discord" src="https://img.shields.io/badge/Discord-Comunidad-9ece6a?style=for-the-badge&labelColor=0b0c13&logo=discord&logoColor=white"></a>
