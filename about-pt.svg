@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="348" viewBox="0 0 1200 348" role="img" aria-label="O ArchLatam é um projeto comunitário da América Latina. Sua obra principal é o Core Linux: uma ISO baseada no Arch Linux, pronta para usar, com instalador gráfico, desktop KDE Plasma ou GNOME, gerenciador de boot Limine (padrão) ou GRUB, snapshots e detecção automática de placas NVIDIA.">
+<rect width="1200" height="348" rx="16" fill="#0b0c13"/>
+<rect x="0.5" y="0.5" width="1199" height="347" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="40" y="44" width="6" height="260" rx="3" fill="#9ece6a"/>
+<text x="72" y="76" font-family="'Chakra Petch','Segoe UI',system-ui,sans-serif" font-size="30" font-weight="700" fill="#e8eaf0">O que é o ArchLatam</text>
+<text x="72" y="128" font-family="'Segoe UI',system-ui,sans-serif" font-size="22" fill="#c0c5d3">O ArchLatam é um projeto comunitário da América Latina. Sua obra principal é o Core Linux:</text>
+<text x="72" y="162" font-family="'Segoe UI',system-ui,sans-serif" font-size="22" fill="#c0c5d3">uma ISO baseada no Arch Linux, pronta para usar, com instalador gráfico, desktop KDE Plasma</text>
+<text x="72" y="196" font-family="'Segoe UI',system-ui,sans-serif" font-size="22" fill="#c0c5d3">ou GNOME, gerenciador de boot Limine (padrão) ou GRUB, snapshots e detecção automática de</text>
+<text x="72" y="230" font-family="'Segoe UI',system-ui,sans-serif" font-size="22" fill="#c0c5d3">placas NVIDIA.</text>
+<rect x="72" y="268" width="144" height="36" rx="8" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.5"/>
+<text x="144.0" y="292" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a">Arch Linux</text>
+<rect x="228" y="268" width="144" height="36" rx="8" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.5"/>
+<text x="300.0" y="292" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a">KDE Plasma</text>
+<rect x="384" y="268" width="89" height="36" rx="8" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.5"/>
+<text x="428.5" y="292" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a">GNOME</text>
+<rect x="485" y="268" width="100" height="36" rx="8" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.5"/>
+<text x="535.0" y="292" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a">Limine</text>
+<rect x="597" y="268" width="78" height="36" rx="8" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.5"/>
+<text x="636.0" y="292" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a">GRUB</text>
+<rect x="687" y="268" width="133" height="36" rx="8" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.5"/>
+<text x="753.5" y="292" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a">Snapshots</text>
+<rect x="832" y="268" width="100" height="36" rx="8" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.5"/>
+<text x="882.0" y="292" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="15" fill="#9ece6a">NVIDIA</text>
+</svg>

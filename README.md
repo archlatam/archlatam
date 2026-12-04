@@ -18,7 +18,7 @@
 
 ## Español
 
-**ArchLatam** es un proyecto comunitario de Latinoamérica. Su obra principal es **Core Linux**: una ISO basada en Arch Linux, lista para usar, con instalador gráfico, escritorio **KDE Plasma** o **GNOME**, gestor de arranque **Limine** (por defecto) o **GRUB**, snapshots y detección automática de tarjetas **NVIDIA**.
+<p align="center"><img src="about-es.svg" alt="ArchLatam es un proyecto comunitario de Latinoamérica. Su obra principal es Core Linux: una ISO basada en Arch Linux, lista para usar, con instalador gráfico, escritorio KDE Plasma o GNOME, gestor de arranque Limine (por defecto) o GRUB, snapshots y detección automática de tarjetas NVIDIA." width="100%"></p>
 
 | | |
 | --- | --- |
@@ -33,7 +33,7 @@
 <summary><b>English</b></summary>
 <a id="english"></a>
 
-**ArchLatam** is a community project from Latin America. Its main work is **Core Linux**: a ready-to-use, Arch Linux-based ISO with a graphical installer, **KDE Plasma** or **GNOME** desktop, **Limine** (default) or **GRUB** bootloader, snapshots and automatic **NVIDIA** card detection.
+<p align="center"><img src="about-en.svg" alt="ArchLatam is a community project from Latin America. Its main work is Core Linux: a ready-to-use, Arch Linux-based ISO with a graphical installer, KDE Plasma or GNOME desktop, Limine (default) or GRUB bootloader, snapshots and automatic NVIDIA card detection." width="100%"></p>
 
 | | |
 | --- | --- |
@@ -46,7 +46,7 @@
 <summary><b>Português (BR)</b></summary>
 <a id="português-br"></a>
 
-O **ArchLatam** é um projeto comunitário da América Latina. Sua obra principal é o **Core Linux**: uma ISO baseada no Arch Linux, pronta para usar, com instalador gráfico, desktop **KDE Plasma** ou **GNOME**, gerenciador de boot **Limine** (padrão) ou **GRUB**, snapshots e detecção automática de placas **NVIDIA**.
+<p align="center"><img src="about-pt.svg" alt="O ArchLatam é um projeto comunitário da América Latina. Sua obra principal é o Core Linux: uma ISO baseada no Arch Linux, pronta para usar, com instalador gráfico, desktop KDE Plasma ou GNOME, gerenciador de boot Limine (padrão) ou GRUB, snapshots e detecção automática de placas NVIDIA." width="100%"></p>
 
 | | |
 | --- | --- |
