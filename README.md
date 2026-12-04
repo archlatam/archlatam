@@ -32,7 +32,7 @@
 </table>
 
 <p align="center">
-  <a href="https://archlatam.github.io/"><img src="https://archlatam.github.io/media/desktop.png" alt="Core Linux con KDE Plasma" width="80%"></a>
+  <a href="https://archlatam.github.io/"><img src="desktop-frame.png" alt="Core Linux con KDE Plasma" width="100%"></a>
 </p>
 
 <details>
